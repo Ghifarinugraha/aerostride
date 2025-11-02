@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroStride - Premium Footwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">AEROSTRIDE</div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Product</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-right">
+                    <button class="btn-signin">Sign In</button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Step Into Comfort<br>with AeroStride</h1>
+                    <p>Temukan koleksi sepatu premium kami yang dirancang untuk gaya hidup aktif Anda. Kenyamanan, kualitas, dan desain modern dalam setiap langkah.</p>
+                    <button class="btn-primary" onclick="scrollToSection('products')">Shop Now</button>
+                </div>
+                <div class="hero-image">
+                    <div class="shoe-placeholder">
+                        <div class="shoe-circle"></div>
+                        <span class="shoe-icon"><img src="images/S_1.png" alt="" height="600px" width="100%" object-fit="cover"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">SCROLL DOWN ↓</div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="why-content">
+                <div class="why-image">
+                    <div class="image-placeholder">
+                        <!-- <span class="placeholder-icon"><img src="/Image/S_2.jpg" alt="" ></span> -->
+                         <img src="images/S_2.jpg" alt="">
+                    </div>
+                </div>
+                <div class="why-text">
+                    <h2>Why choose AeroStride?</h2>
+                    <p>AeroStride menyediakan sepatu berkualitas premium dengan desain modern yang Anda butuhkan untuk gaya hidup aktif. Produk kami dirancang dengan teknologi terkini untuk memberikan kenyamanan maksimal sepanjang hari.</p>
+                    <button class="btn-link">Read More →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">OUR PREMIUM SERVICE</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Shoe Repair</h3>
+                    <p>Kami menyediakan layanan perbaikan sepatu profesional dengan harga terjangkau dan hasil memuaskan.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👟</div>
+                    <h3>Premium Collection</h3>
+                    <p>Koleksi sepatu premium dengan kualitas terbaik untuk berbagai aktivitas dan gaya hidup Anda.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💳</div>
+                    <h3>Easy Payment</h3>
+                    <p>Kami melayani berbagai sistem pembayaran untuk memudahkan transaksi Anda dengan aman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Product Section -->
+    <section class="featured-product" id="products">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-images">
+                    <h2 class="featured-title">Let's<br><span>Walk</span></h2>
+                    <div class="product-images">
+                        <div class="product-img main-img">
+                            <div class="img-placeholder">
+                                <img src="images/S_3.jpg" alt="">
+                            </div>
+                        </div>
+                        <!-- <div class="product-img secondary-img">
+                            <div class="img-placeholder">
+                                <span class="placeholder-icon">👟</span>
+                            </div>
+                        </div> -->
+                    </div>
+                    <div class="product-price">
+                        <span class="price">Rp 899.000</span>
+                        <button class="btn-shop">SHOP NOW</button>
+                    </div>
+                </div>
+                <div class="featured-text">
+                    <h3>THE RUNNER</h3>
+                    <h4>SEPATU DENGAN KENYAMANAN MAKSIMAL UNTUK AKTIVITAS ANDA</h4>
+                    <p>The Runner adalah sepatu sempurna yang mendukung Anda dalam setiap langkah. Sepatu ini hadir dengan teknologi bantalan udara yang memberikan kenyamanan ekstra.</p>
+                    <p>Tersedia dalam berbagai pilihan warna menarik, The Runner akan membuat Anda tampil percaya diri. Desain ergonomis dan material berkualitas tinggi memastikan setiap langkah Anda nyaman dan stabil.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid Section -->
+    <section class="products-grid">
+        <div class="container">
+            <h2 class="section-title">OUR PRODUCTS</h2>
+            <div class="filter-tabs">
+                <button class="tab-btn active" data-category="all">All Products</button>
+                <button class="tab-btn" data-category="running">Running</button>
+                <button class="tab-btn" data-category="casual">Casual</button>
+                <button class="tab-btn" data-category="sports">Sports</button>
+            </div>
+            <div class="products-container" id="productsContainer">
+                <!-- Dibuka pake javascript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About AeroStride</h2>
+                <p>AeroStride adalah brand sepatu premium yang berfokus pada kenyamanan, kualitas, dan desain modern. Kami percaya bahwa setiap langkah Anda berharga, dan kami berkomitmen untuk memberikan produk terbaik yang mendukung gaya hidup aktif Anda.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>10K+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Product Collection</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5★</h3>
+                        <p>Customer Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">GET IN TOUCH</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <p>Jl. Sepatu Premium No. 123, Sebelas April Sumedang</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📧</span>
+                        <p>info@aerostride.com</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📱</span>
+                        <p>+62 812-3456-7890</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Nama Anda" required>
+                    <input type="email" placeholder="Email Anda" required>
+                    <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AEROSTRIDE</h3>
+                    <p>Premium footwear untuk gaya hidup aktif Anda.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/_rizki.ghi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AeroStride & Rizki Ghifari Nugraha. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="img-placeholder">
+                        <span class="placeholder-icon">👟</span>
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Product Name</h2>
+                    <p class="modal-price" id="modalPrice">Rp 0</p>
+                    <p id="modalDescription">Product description</p>
+                    <div class="modal-options">
+                        <div class="option-group">
+                            <label>Size:</label>
+                            <select id="sizeSelect">
+                                <option>38</option>
+                                <option>39</option>
+                                <option>40</option>
+                                <option>41</option>
+                                <option>42</option>
+                                <option>43</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <select id="colorSelect">
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Blue</option>
+                                <option>Red</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn-primary btn-add-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
